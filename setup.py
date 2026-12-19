@@ -12,11 +12,11 @@ setup(
     python_requires=">=3.11",
     install_requires=[
         "psycopg2-binary==2.9.9",
-        "snowflake-connector-python==3.7.0",
+        "snowflake-connector-python==4.7.3",
         "hvac==2.1.0",
         "boto3==1.34.0",
         "botocore==1.34.0",
-        "requests==2.31.0",
+        "requests==2.33.0",
     ],
 )
 
